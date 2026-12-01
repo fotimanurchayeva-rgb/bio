@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIO-LAB AI — Uy hayvonlari uchun intellektual yordamchi bot</title>
+<meta name="description" content="Hayvonlarni oziqlantirish, emlash, taqqoslash va o‘sish grafigi bo‘yicha aqlli yordamchi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐄%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side">
+    <div class="logo">
+      <svg viewBox="0 0 64 54" aria-hidden="true">
+        <path d="M8 6c8-2 14 2 17 9-8 1-15-1-17-9z" fill="#3cc04a"/><path d="M56 6c-8-2-14 2-17 9 8 1 15-1 17-9z" fill="#3cc04a"/>
+        <path d="M20 16c4-3 20-3 24 0 2 12-3 30-12 36C23 46 18 28 20 16z" fill="#0f7a1f"/>
+        <circle cx="26" cy="27" r="2.6" fill="#fff"/><circle cx="38" cy="27" r="2.6" fill="#fff"/><ellipse cx="32" cy="40" rx="6" ry="4" fill="#bfe8a0"/>
+      </svg>
+      <b>BIO-LAB <span>AI</span></b>
+      <small>Uy hayvonlari uchun<br>intellektual yordamchi bot</small>
+    </div>
+    <div class="mascot"><img src="img/robot.jpg" alt="BIO-LAB AI yordamchi robot"></div>
+    <nav class="nav" id="nav" aria-label="Asosiy menyu"></nav>
+    <div class="slogan">Sog‘lom hayvon –<br>baxtli xo‘jalik! 🌿</div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <button class="chip round menu-btn" id="menuBtn" aria-label="Menyu">☰</button>
+      <span class="leaf" aria-hidden="true">🌿</span>
+      <div class="grow"><h1 id="pgTitle">BIO-LAB AI</h1><p id="pgSub"></p></div>
+      <div class="chip weather" id="weather" title="Ob-havo">☀️ <span>—</span></div>
+      <button class="chip round" id="themeBtn" aria-label="Tungi rejim">🌙</button>
+      <button class="chip user" id="userBtn"><span>👤</span><span class="t" id="userName">Foydalanuvchi</span></button>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+<div id="overlay"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
